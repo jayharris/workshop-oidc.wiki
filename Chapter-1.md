@@ -10,7 +10,7 @@ dotnet add package IdentityServer4.AspNetIdentity
 ## 1.1: Register IdentityServer with the Application
 `IdentityProvider\Startup.cs`
 ```csharp
-using IdentityProvider.Data;
+using IdentityServer4.Models;
 ```
 
 `IdentityProvider\Startup.cs` at the end of `ConfigureServices`
