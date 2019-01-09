@@ -119,7 +119,11 @@ namespace IdentityProvider
 }
 ```
 
-`IdentityProvider\Program.cs` add `using Microsoft.Extensions.DependencyInjection;` and replace `Main` method contents.
+`IdentityProvider\Program.cs` add `using Microsoft.Extensions.DependencyInjection;` and replace `Main` method contents
+```csharp
+using Microsoft.Extensions.DependencyInjection;
+```
+
 ```csharp
 var seed = args.Any(x => x == "/seed");
 if (seed) args = args.Except(new[] { "/seed" }).ToArray();
