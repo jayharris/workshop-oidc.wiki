@@ -15,7 +15,7 @@ using IdentityServer4.Models;
 
 `IdentityProvider\Startup.cs` at the end of `ConfigureServices`
 ```csharp
-services.AddIdentityServer()
+var identityServerBuilder = services.AddIdentityServer()
   .AddInMemoryIdentityResources(Enumerable.Empty<IdentityResource>())
   .AddInMemoryApiResources(Enumerable.Empty<ApiResource>())
   .AddInMemoryClients(Enumerable.Empty<Client>())
