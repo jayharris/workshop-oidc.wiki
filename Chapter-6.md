@@ -220,7 +220,7 @@ Add a Logout Link to the Navigation bar.
 Add a Logout Action.
 `WebClient\Controllers\HomeController.cs`
 ```csharp
-using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Authentication;
 ```
 
 `WebClient\Controller\HomeController.cs`
