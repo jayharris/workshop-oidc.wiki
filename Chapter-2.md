@@ -76,6 +76,12 @@ dotnet run
 
 ## 2.7: Add Signing Credentials to the Provider
 
+
+In `IdentityProvider\Startup.cs`, modify the signature of the `ConfigureServices` method, adding `IHostingEnvironment env`.
+```csharp
+public void ConfigureServices(IServiceCollection services, IHostingEnvironment env)
+```
+
 In `IdentityProvider\Startup.cs`, append to `ConfigureServices`:
 ```csharp
 if (Environment.IsDevelopment())
