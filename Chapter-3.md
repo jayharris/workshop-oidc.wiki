@@ -51,7 +51,7 @@ Stop execution after you have completed testing.
 
 ```bash
 # From ./src/ApiResource
-dotnet add package IdentityServer4.AccessTokenValidation"
+dotnet add package IdentityServer4.AccessTokenValidation
 ```
 
 ## 3.6: Add a new Resource configuration to the Identity Provider
