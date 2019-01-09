@@ -18,7 +18,7 @@ private const string ClientScope = "apiResource";
 
 ## 4.3: Set the scope for the Client
 
-`IdentityProfier\IdentityConfiguration.cs` within the `GetClients` method, for the `ConsoleClient` client, revised the `AllowedScopes` setting to `apiResource`:
+`IdentityProvider\IdentityConfiguration.cs` within the `GetClients` method, for the `ConsoleClient` client, revised the `AllowedScopes` setting to `apiResource`:
 ```csharp
 new Client
 {
