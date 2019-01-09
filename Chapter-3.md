@@ -56,7 +56,7 @@ dotnet add package IdentityServer4.AccessTokenValidation
 
 ## 3.6: Add a new Resource configuration to the Identity Provider
 
-Add an API Resource to `IdentityProfier\IdentityConfiguration.cs` within the `GetApis` method:
+Add an API Resource to `IdentityProvider\IdentityConfiguration.cs` within the `GetApis` method:
 ```csharp
 new ApiResource("apiResource", "API Resource")
 ```
