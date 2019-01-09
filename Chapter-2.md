@@ -71,10 +71,39 @@ dotnet run
 # From ./src/ConsoleClient
 dotnet run
 
+# Expected result: Exception: "Keyset is missing"
+```
+
+## 2.7: Add Signing Credentials to the Provider
+
+In `IdentityProvider\Startup.cs`, append to `ConfigureServices`:
+```csharp
+if (Environment.IsDevelopment())
+{
+  identityServerBuilder
+    .AddDeveloperSigningCredential();
+}
+else
+{
+  throw new Exception("Add Production signing credentials");
+}
+```
+
+## 2.8: Run the Provider and test the Console
+
+```bash
+# From ./src/IdentityProvider/
+dotnet run
+```
+
+```bash
+# From ./src/ConsoleClient
+dotnet run
+
 # Expected result: "Successful endpoint discovery"
 ```
 
-## 2.7: Add a Client configuration to the Provider
+## 2.9: Add a Client configuration to the Provider
 
 `IdentityProvider` add `IdentityConfiguration.cs`
 ```csharp
@@ -140,7 +169,7 @@ return new List<ApiResource>
 };
 ```
 
-## 2.8: Add constants for the Client configuration
+## 2.10: Add constants for the Client configuration
 
 `ConsoleClient\Program.cs` within the `Program` class:
 ```csharp
@@ -149,7 +178,7 @@ private const string ClientSecret = "secretKey";
 private const string ClientScope = "protectedApi";
 ```
 
-## 2.9: Send a Token request to the provider
+## 2.11: Send a Token request to the provider
 
 `ConsoleClient\Program.cs` append to the `MainAsync` method of the `Program` class:
 ```csharp
@@ -166,7 +195,7 @@ Console.WriteLine($"Identity Response Code: {(int) tokenResponse.HttpStatusCode}
 Console.WriteLine($"Token Response:\n{tokenResponse.Json}\n\n");
 ```
 
-## 2.10: Run the Provider and test the Console
+## 2.12: Run the Provider and test the Console
 
 ```bash
 # From ./src/IdentityProvider/
